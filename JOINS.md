@@ -67,3 +67,10 @@ ON
     Employees.DeptID = Departments.DeptID;
 
 ![{AD7D61CA-605B-4E75-BFB6-4E9CD5F8C05A}](https://github.com/user-attachments/assets/ddf16ff8-0883-4c00-845f-5b89d5cc7531)
+
+Explanation of Joins
+INNER JOIN: Returns only the rows with matching values in both tables. In this case, it shows employees with valid department assignments.
+
+LEFT JOIN: Returns all rows from the left table (Employees) and the matched rows from the right table (Departments). If there is no match, NULL values are returned for the right side.
+
+RIGHT JOIN: Returns all rows from the right table (Departments) and the matched rows from the left table (Employees). If there is no match, NULL values are returned for the left side.
